@@ -52,7 +52,8 @@
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.4",
     "@deepseek-ai/dsh-agent": ">=0.1.7-0 <0.5.0-0",
-    "@deepseek-ai/dsh-mcp-client": ">=0.1.7-0 <0.5.0-0"
+    "@deepseek-ai/dsh-mcp-client": ">=0.1.7-0 <0.5.0-0",
+    "@deepseek-ai/schemastery": "^3.18.5"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/cordis": {
@@ -62,6 +63,9 @@
       "optional": true
     },
     "@deepseek-ai/dsh-mcp-client": {
+      "optional": true
+    },
+    "@deepseek-ai/schemastery": {
       "optional": true
     }
   },

@@ -20,6 +20,13 @@ describe('package manifest', () => {
     }
   })
 
+  it('运行时直接导入的 @deepseek-ai/schemastery 声明为可选 peer，由 Harness 提供', () => {
+    // lib/config.js 裸导入该包；link: 安装时只有写进 peerDependencies，
+    // DSH 才会把它路由到安装目录自带的那份副本。
+    assert.equal(pkg.peerDependencies?.['@deepseek-ai/schemastery'], '^3.18.5')
+    assert.equal(pkg.peerDependenciesMeta?.['@deepseek-ai/schemastery']?.optional, true)
+  })
+
   it('导出 locale、icon 与运行时入口', () => {
     assert.equal(pkg.exports?.['.']?.default, './lib/index.js')
     assert.equal(pkg.exports?.['./locale/*.json'], './locale/*.json')
