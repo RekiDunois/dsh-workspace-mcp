@@ -150,7 +150,7 @@ dsh --profile <profile> --dump-config | grep -A 4 workspace-mcp
 
 ## 兼容性
 
-- DSH `>=0.1.7-0 <0.3.0`（peer 范围，安装时按运行时版本校验）。
+- DSH `>=0.1.7-0 <0.5.0-0`（peer 范围，安装时按运行时版本校验）。
 - Node.js `>=22`。
 - 依赖的 `@deepseek-ai/dsh-*` 均为可选 peer，由 Harness 安装目录提供，不重复安装。
 

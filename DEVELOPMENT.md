@@ -69,7 +69,7 @@ dsh --profile verify --dump-config-schema   # 会真正 import 本包与 schemas
 ### 前置条件
 
 - `package.json` 必须声明 `dsh.bundle`（本包已有 `cordis.patch.yml`）；
-- 每个上市版本必须在 `engines.dsh` 里声明 DSH 兼容范围（本包为 `>=0.1.7-0 <0.3.0`）；
+- 每个上市版本必须在 `engines.dsh` 里声明 DSH 兼容范围（本包为 `>=0.1.7-0 <0.5.0-0`）；
 - 建议补齐 `author`、`homepage`、`repository`，它们会出现在市场卡片和插件页。
 
 ### 步骤

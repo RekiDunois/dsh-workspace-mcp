@@ -13,6 +13,11 @@ describe('package manifest', () => {
     assert.equal(pkg.dsh?.bundle?.patch, './cordis.patch.yml')
     assert.equal(typeof pkg.engines?.dsh, 'string')
     assert.ok(pkg.engines.dsh.length > 0)
+    // 0.4.0-rc.1 运行时（含预发布版本）必须被范围接受；上限不跨到 0.5。
+    assert.equal(pkg.engines.dsh, '>=0.1.7-0 <0.5.0-0')
+    for (const peer of ['@deepseek-ai/dsh-agent', '@deepseek-ai/dsh-mcp-client']) {
+      assert.equal(pkg.peerDependencies?.[peer], pkg.engines.dsh, `${peer} 范围应与 engines.dsh 一致`)
+    }
   })
 
   it('导出 locale、icon 与运行时入口', () => {
